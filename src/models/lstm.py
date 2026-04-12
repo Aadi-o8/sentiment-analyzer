@@ -216,4 +216,4 @@ def train_lstm(
 
         print(f"\nBest Val Acc: {best_val_acc:.4f} | Test Acc: {test_acc:.4f} | Test AUC: {test_auc:.4f}")
 
-    return model, {"test_accuracy": test_acc, "test_roc_auc": test_auc}
+    return model, {"test_accuracy": test_acc, "test_roc_auc": test_auc}, vocab
