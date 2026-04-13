@@ -23,14 +23,14 @@ class PredictRequest(BaseModel):
 
 class PredictResponse(BaseModel):
     text: str
-    sentiment: str            # "positive" or "negative"
-    confidence: float         # probability of predicted class
+    sentiment: str 
+    confidence: float 
     model_version: str
     inference_time_ms: float
 
 
 class BatchPredictRequest(BaseModel):
-    texts: List[str] = Field(..., min_length=1, max_length=32)  # max 32 per batch
+    texts: List[str] = Field(..., min_length=1, max_length=32) 
     model_version: ModelVersion = ModelVersion.bert
 
 

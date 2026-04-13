@@ -23,11 +23,6 @@ predictor: ModelPredictor = None
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    """
-    Load models once at startup, release at shutdown.
-    The lifespan context manager is FastAPI's modern replacement for
-    @app.on_event("startup") — cleaner and handles exceptions better.
-    """
     global predictor
 
     # Get MLflow run IDs
